@@ -319,22 +319,15 @@ You can deploy both frontend and backend on Render:
 - Check Node.js version (v14+)
 - Verify all environment variables are set
 
-## 📝 Notes
+##  Notes
 
 - The application uses mock data when the API is unavailable
 - Data is cached for 24 hours in MongoDB
 - Geolocation requires HTTPS in production (or localhost for development)
 - All Indian states and major districts are pre-configured
 
-## 🤝 Contributing
 
-Feel free to submit issues and enhancement requests!
-
-## 📄 License
-
-MIT License - feel free to use this project for learning and development.
-
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Data sourced from [data.gov.in](https://data.gov.in)
 - Built with React, Node.js, MongoDB, and Tailwind CSS
